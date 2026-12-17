@@ -419,7 +419,7 @@ h1{
 ------------------------------------------------------ */
 #skills{
     background-image: url(../images/background_skills_sp.jpg);
-    background-size: cover;
+    background-size: contain;
     background-attachment: fixed;
     background-repeat: no-repeat;
 }
