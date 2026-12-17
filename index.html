@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Haruna Tamura Portfolio</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+
+
+    <!-- 以下、Loading --------------------------------------->
+    <div class="loading" id="loading">
+        <div class="loading-content">
+
+    <!-- 回転する文字 -->
+            <svg class="loading-text" viewBox="0 0 240 240">
+                <defs>
+                    <path
+                    id="circlePath"
+                    d="M 120,120 m -90,0
+                       a 90,90 0 1,1 180,0
+                       a 90,90 0 1,1 -180,0"
+                  />
+                </defs>
+
+                <text>
+                    <textPath href="#circlePath">
+                    Loading ・・・ Loading ・・・ Loading ・・・Loading ・・・ Loading ・・・
+                    </textPath>
+                </text>
+            </svg>
+
+    <!-- 中央の画像 -->
+            <div class="loading-image">
+                <img src="images/loading.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Loadingここまで -------------------------------->
+
+
+        <header class="sp-header header">
+            <a href="#"
+                ><img class="logo" src="images/logo.webp" alt="logo"
+            /></a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="sp-nav">
+                <ul>
+                    <li><a class="font-english heading-large" href="#">Top</a></li>
+                    <li><a class="font-english heading-large" href="#about">About</a></li>
+                    <li><a class="font-english heading-large" href="#skills">Skills</a></li>
+                    <li><a class="font-english heading-large" href="#works">Works</a></li>
+                    <li><a class="font-english heading-large" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <header class="pc-header header">
+            <div class="inner-header">
+                <a href="#"
+                    ><img class="logo" src="images/logo.webp" alt="logo"
+                /></a>
+                <nav class="pc-nav">
+                    <ul>
+                        <li><a class="font-english" href="#">Top</a></li>
+                        <li><a class="font-english" href="#about">About</a></li>
+                        <li>
+                            <a class="font-english" href="#skills">Skills</a>
+                        </li>
+                        <li><a class="font-english" href="#works">Works</a></li>
+                        <li>
+                            <a class="font-english" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="hero">
+
+                <!-- アニメーション -->
+                <div class="floating-effects">
+                    <span class="bubble bubble1"></span>
+                    <span class="bubble bubble2"></span>
+                    <span class="bubble bubble3"></span>
+                    <span class="bubble bubble4"></span>
+                    <span class="bubble bubble5"></span>
+                    <span class="bubble bubble6"></span>
+                </div>
+
+                <!-- メインコンテンツ -->
+                <div class="hero-content">
+                    <h1>
+                        <span class="color-h">H</span>aruna
+                        <span class="color-t">T</span>amura<br>
+                        Portfolio
+                        </h1>
+                    <p>Welcome to my Portfolio</p>
+                </div>
+
+            </div>
+
+            <section id="about" class="wrapper">
+                <h2 class="align-center font-english heading-large">About</h2>
+                <div class="about-container">
+                    <div class="about-box1">
+                        <div class="about-boxsub">
+                            <div class="about-boxsub1">
+                                <img class="profile-photo" src="images/profile.jpg" alt="" />
+                            </div>
+                            <div class="about-boxsub2">
+                                <p class="align-center heading-medium">Haruna Tamura</p>
+                            </div>
+                        </div>
+                        <p>
+                            これまで20年以上にわたり事務職として勤務。<br>
+                            退職後、キャリアート大通校に入校し、
+                            HTML/CSSやグラフィックソフトを学習中。
+                        </p>
+                    </div>
+                    <div class="about-box2">
+                        <img src="images/about1.jpg" alt="tulip" />
+                    </div>                    
+                </div>
+                <a href="about.html">
+                    <p class="more align-center">More Abouto Me...</p>
+                </a>
+            </section>
+
+            <section id="skills">
+                <div class="wrapper">
+                    <div class="skills-white">
+                        <h2 class="align-center font-english heading-large">Skills</h2>
+                        <div class="skills-card">
+                            <img
+                                src="images/icon_skills_htmlcss.png"
+                                alt="HTML/CSS"
+                                class="skills-icon"
+                            />
+                            <h3 class="skills-title">HTML/CSS</h3>
+                            <div class="skills-description">
+                                <p>
+                                    職業訓練で学習。<br />
+                                    Visual Studio
+                                    Codeを使用し、デザインカンプをもとに
+                                    HTML・CSSでWebページを構築できます。レスポンシブデザインにも対応可能です。
+                                </p>
+                            </div>
+                        </div>
+                        <div class="skills-card">
+                            <img
+                                src="images/icon_skills_photoshop.png"
+                                alt="Photoshop"
+                                class="skills-icon"
+                            />
+                            <h3 class="skills-title">Photoshop</h3>
+                            <div class="skills-description">
+                                <p>
+                                    職業訓練で基本操作を習得。<br />
+                                    色調補正やレイヤーマスクを使用した画像の切り抜き・加工など、基本的な画像編集が可能です。
+                                </p>
+                            </div>
+                        </div>
+                        <div class="skills-card">
+                            <img
+                                src="images/icon_skills_illustrator.png"
+                                alt="Illustrator"
+                                class="skills-icon"
+                            />
+                            <h3 class="skills-title">Illustrator</h3>
+                            <div class="skills-description">
+                                <p>
+                                    職業訓練で基本操作を習得。<br />
+                                    図形やペンツールを使用した描画、文字組み、パスファインダーなどの操作が可能です。デザインカンプやバナーの制作にも使用しています。
+                                </p>
+                            </div>
+                        </div>
+                        <div class="skills-card">
+                            <img
+                                src="images/icon_skills_figma.png"
+                                alt="Figma"
+                                class="skills-icon"
+                            />
+                            <h3 class="skills-title">Figma</h3>
+                            <div class="skills-description">
+                                <p>
+                                    独学で学習中。<br />
+                                    UIデザインやオートレイアウト、コンポーネント、プロトタイプなどの基本操作を学んでいます。今後、制作にも活用していきたいと考えています。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="works">
+                <div class="wrapper">
+                    <h2 class="align-center font-english heading-large">Works</h2>
+
+                    <div class="works-area">
+                        <a href="works01.html">
+                            <div class="works-card">
+                                <div class="works-imgbox">
+                                    <img src="images/works01.png" alt="works01" />
+                                </div>
+                                <h3 class="font-english heading-medium">Website</h3>
+                                <div class="works-title">
+                                    <p class="works-category">学校課題</p>
+                                    <p class="works-name">カフェサイト</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="works02.html">
+                            <div class="works-card">
+                                <div class="works-imgbox">
+                                    <img src="images/works02.png" alt="works02" />
+                                </div>
+                                <h3 class="font-english heading-medium">Graphic</h3>
+                                <div class="works-title">
+                                    <p class="works-category">学校課題</p>
+                                    <p class="works-name">店内ポップ</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="works03.html">
+                            <div class="works-card">
+                                <div class="works-imgbox">
+                                    <img src="images/works03.jpg" alt="works03" />
+                                </div>
+                                <h3 class="font-english heading-medium">Banner</h3>
+                                <div class="works-title">
+                                    <p class="works-category">自主制作</p>
+                                    <p class="works-name">イベント広告バナー</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="works04.html">
+                            <div class="works-card">
+                                <div class="works-imgbox">
+                                    <img src="images/works04.jpg" alt="works04"/>
+                                </div>
+                            <h3 class="font-english heading-medium">Banner</h3>
+                            <div class="works-title">
+                                <p class="works-category">自主制作</p>
+                                <p class="works-name">求人広告バナー</p>
+                            </div>
+                        </div>
+                        </a>
+                        <div class="works-card">
+                            <div class="works-imgbox">
+                                <img src="images/works00.png" alt="準備中" />
+                            </div>
+                            <h3 class="font-english heading-medium">Graphic</h3>
+                            <div class="works-title">
+                                <p class="works-category">自主制作</p>
+                                <p class="works-name">準備中</p>
+                            </div>
+                        </div>
+                        <div class="works-card">
+                            <div class="works-imgbox">
+                                <img src="images/works00.png" alt="準備中" />
+                            </div>
+                            <h3 class="font-english heading-medium">Graphic</h3>
+                            <div class="works-title">
+                                <p class="works-category">自主制作</p>
+                                <p class="works-name">準備中</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+                
+            <section id="contact">
+                <div class="wrapper">
+                    <h2 class="align-center font-english heading-large">Contact</h2>
+                    <div class="align-center contact-box">
+                        <p>下記アドレスまで<br>
+                            お気軽にお問い合わせください</p>
+                        <div class="mail">
+                            <img src="images/icon-mail.png" alt="メール">
+                            <p>E-MAIL:XXXXXXXX@XXXXXXXXXXXXXXXXXXxxx</p>
+                        </div>
+                    </div>
+                </div>
+            </section>   
+        </main>
+
+        <footer>
+            <small class="font-english">&copy; 2026 Haruna Tamura</small>
+        </footer>
+    </body>
+</html>
