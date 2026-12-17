@@ -415,7 +415,7 @@ h1{
 #skills{
     background-image: url(../images/background_skills_sp.jpg);
     background-size: cover;
-    background-attachment: fixed;
+    background-attachment: scroll;
     background-repeat: no-repeat;
 }
 #skills h2{
@@ -471,7 +471,7 @@ h1{
 #works{
     background-image: url(../images/background_works_sp.jpeg);
     background-size: cover;
-    background-attachment: fixed;
+    background-attachment: scroll;
     background-repeat: no-repeat;
 }
 #works h2{
@@ -511,7 +511,7 @@ h1{
 #contact{
     background-image: url(../images/background_contact.jpeg);
     background-size: cover;
-    background-attachment: fixed;
+    background-attachment: scroll;
     background-repeat: no-repeat;
     background-position: -200px top;
 }
@@ -801,6 +801,7 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 20px;
 }
 #contact img{
     width: 50px;
