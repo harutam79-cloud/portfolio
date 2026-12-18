@@ -7,9 +7,8 @@
     list-style: none;
     color: #666666;
     font-size: 15px;
-    font-family: "Noto Sans JP", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 350;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 400;
     font-style: normal;
     line-height: 1.7;
 }
@@ -344,7 +343,7 @@ body.loaded .header {
 }
 
 .sp-nav {
-    background-color: #ffffff;
+    background-color: rgb(255, 246, 246);
     width: 300px;
     height: 650px;
     position: fixed;
@@ -436,6 +435,9 @@ h1{
     display: block;
     margin: 0 auto;
 }
+.name{
+    font-size: 1.15rem;
+}
 #about p,.about p{
     margin-bottom: 30px;
 }
@@ -446,12 +448,21 @@ h1{
 .about-box2 img{
     width: 70%;
 }
-.more{
-    border: 1px solid #666666;
+.about-btn{
+    border:1px solid rgb(151 215 174) ;
+    color: #666666;
     display: block;
     width: fit-content;
-    padding: 10px 20px;
-    margin: 30px auto;
+    margin: 50px auto 0;
+    padding: 5px 10px;
+    border-radius: 10px;
+    position: relative;
+    top: -1px;
+    transition: 1s;
+}
+.about-btn:hover{
+    background-color: rgba(151, 215, 174, 0.632);
+    top: 1px;
 }
 
 
@@ -545,6 +556,7 @@ h1{
     margin-right: 5px;
     padding: 5px;
     border-radius: 5px;
+    font-size: 0.8rem;
 }
 .works-name{
     font-size: 1.1rem;
@@ -613,22 +625,7 @@ footer{
 .about3-img img{
     width: 80%;
 }
-.about-btn{
-    border:1px solid rgb(151 215 174) ;
-    color: #666666;
-    display: block;
-    width: fit-content;
-    margin: 50px auto;
-    padding: 5px 10px;
-    border-radius: 10px;
-    position: relative;
-    top: -1px;
-    transition: 1s;
-}
-.about-btn:hover{
-    background-color: rgba(151, 215, 174, 0.632);
-    top: 1px;
-}
+
 
 /* works-detail
 ------------------------------------------------ */
