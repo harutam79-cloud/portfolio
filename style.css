@@ -6,7 +6,11 @@
     text-decoration: none;
     list-style: none;
     color: #666666;
-    font-size: 12px;
+    font-size: 15px;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.7;
 }
 img {
     vertical-align: bottom;
@@ -44,11 +48,34 @@ section {
     text-align: center;
 }
 .heading-large {
-    font-size: 2rem;
+    font-size: 3rem;
     padding-bottom: 50px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;    
 }
 .heading-medium {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+}
+.sp-nav ul li a,
+.pc-nav ul li a{
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+h2,h3,h4{
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;    
 }
 
 
@@ -316,9 +343,9 @@ body.loaded .header {
 }
 
 .sp-nav {
-    background-color: #ffffff;
+    background-color: rgb(255, 246, 246);
     width: 300px;
-    height: 600px;
+    height: 650px;
     position: fixed;
     top: 0;
     right: 0;
@@ -357,24 +384,41 @@ body.loaded .header {
 ------------------------------------------------------- */
 .hero{
     height: 700px;
-    background-image: url(../images/hero_sp_2.jpg);
+    background-image: url(../images/hero_sp.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: left top;
     padding-top: 50px;
 }
 h1{
-    padding-top: 500px;
+    padding-top: 400px;
     padding-left: 50px;
+    font-size: 30px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.color-h {
+    color: rgb(229 151 151);
+    padding-top: 500px;
+    font-size: 30px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.color-t {
+    color: rgb(151 215 174);
+    padding-top: 500px;
+    font-size: 30px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
 }
 .hero p{
     padding-left: 50px;
-}
-.color-h {
-  color: rgb(229 151 151);
-}
-.color-t {
-  color: rgb(151 215 174);
 }
 
 /* about
@@ -391,6 +435,9 @@ h1{
     display: block;
     margin: 0 auto;
 }
+.name{
+    font-size: 1.15rem;
+}
 #about p,.about p{
     margin-bottom: 30px;
 }
@@ -399,14 +446,23 @@ h1{
     margin: 50px auto;
 }
 .about-box2 img{
-    width: 60%;
+    width: 70%;
 }
-.more{
-    border: 1px solid #666666;
+.about-btn{
+    border:1px solid rgb(151 215 174) ;
+    color: #666666;
     display: block;
     width: fit-content;
-    padding: 10px 20px;
-    margin: 30px auto;
+    margin: 50px auto 0;
+    padding: 5px 10px;
+    border-radius: 10px;
+    position: relative;
+    top: -1px;
+    transition: 1s;
+}
+.about-btn:hover{
+    background-color: rgba(151, 215, 174, 0.632);
+    top: 1px;
 }
 
 
@@ -500,9 +556,10 @@ h1{
     margin-right: 5px;
     padding: 5px;
     border-radius: 5px;
+    font-size: 0.8rem;
 }
 .works-name{
-    font-size: 1.2rem;
+    font-size: 1.1rem;
 }
 
 
@@ -529,8 +586,16 @@ h1{
     display: block;
     margin: 50px auto 0;
 }
+.address{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    border-bottom: 1px solid #666666;
+}
 
 
+/* footer
+---------------------------------------------- */
 footer{
     height: 50px;
     text-align: right;
@@ -545,33 +610,25 @@ footer{
     color: rgb(151 215 174);
     font-size: 1.1em;
 }
+.small{
+    font-size: 13px;
+}
 .about h4{
     color: #666666;
     font-weight: normal;
     margin-top: 10px;
+    font-size: 13px;
+    color: rgb(151 215 174);
 }
+.about2-img,
 .about3-img{
     text-align: center;
 }
+.about2-img img,
 .about3-img img{
     width: 80%;
 }
-.about-btn{
-    border:1px solid rgb(151 215 174) ;
-    color: #666666;
-    display: block;
-    width: fit-content;
-    margin: 50px auto;
-    padding: 5px 10px;
-    border-radius: 10px;
-    position: relative;
-    top: -1px;
-    transition: 1s;
-}
-.about-btn:hover{
-    background-color: rgba(151, 215, 174, 0.632);
-    top: 1px;
-}
+
 
 /* works-detail
 ------------------------------------------------ */
@@ -583,13 +640,17 @@ footer{
 }
 .works-detail h3{
     color: rgb(229 151 151);
+    font-size: 1.5rem;
+}
+.works-detail h4{
+    color: rgb(229 151 151);
 }
 .works-detail img{
     max-width: 80%;
     border-radius: 10px;
 }
 .works-detail .works_category{
-    font-size: 11px;
+    font-size: 12px;
 }
 .works-btn{
     border:1px solid rgb(229 151 151) ;
@@ -627,6 +688,9 @@ footer{
 
  
 /* レイアウト */
+*{
+    font-size: 14px;
+}
 .heading-large {
     font-size: 3rem;
 }
@@ -676,10 +740,40 @@ main{
 }
 .hero{
     height: 800px;
-    background-image: url(../images/hero_2.jpg);
+    background-image: url(../images/hero.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center top;
+}
+h1{
+    padding-top: 400px;
+    padding-left: 50px;
+    font-size: 40px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+.color-h {
+    color: rgb(229 151 151);
+    padding-top: 500px;
+    font-size: 40px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+.color-t {
+    color: rgb(151 215 174);
+    padding-top: 500px;
+    font-size: 40px;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+.hero p{
+    padding-left: 50px;
 }
 
 
@@ -713,7 +807,7 @@ main{
     margin-bottom: 0px;
 }
 .about-box2{
-    width: 50%;
+    width: 80%;
     order: 1;
     text-align: center;
 }
@@ -801,10 +895,11 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 20px;
 }
 #contact img{
     width: 50px;
-    margin: 0;
+    margin: 0 10px;
 }
 
 
