@@ -604,6 +604,7 @@ h1{
     padding: 5px;
     border-radius: 5px;
     font-size: 0.8rem;
+    white-space: nowrap;
 }
 .works-name{
     font-size: 1.1rem;

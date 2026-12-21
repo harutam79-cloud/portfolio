@@ -48,19 +48,28 @@ window.addEventListener("load", function () {
 
 
 
-const scrollIndicator = document.getElementById("scrollIndicator");
-const contactSection = document.getElementById("contact");
+const scrollIndicator = document.querySelector(".scroll-indicator");
+const backButtons = document.querySelectorAll(".back");
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-        if (entry.isIntersecting) {
+if (scrollIndicator && backButtons.length > 0) {
+
+    const observer = new IntersectionObserver((entries) => {
+
+        const isBackButtonVisible = entries.some(
+            entry => entry.isIntersecting
+        );
+
+        if (isBackButtonVisible) {
             scrollIndicator.classList.add("is-hidden");
         } else {
             scrollIndicator.classList.remove("is-hidden");
         }
-    });
-}, {
-    threshold: 0.2
-});
 
-observer.observe(contactSection);
+    }, {
+        threshold: 0.1
+    });
+
+    backButtons.forEach(button => {
+        observer.observe(button);
+    });
+}
