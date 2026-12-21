@@ -752,6 +752,11 @@ footer{
 }
 
 
+/* scroll-indicator */
+.scroll-indicator {
+    right: 100px;
+}
+
 /* header */
 .sp-header {
     display: none;
