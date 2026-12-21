@@ -44,3 +44,23 @@ window.addEventListener("load", function () {
   }
 
 });
+
+
+
+
+const scrollIndicator = document.getElementById("scrollIndicator");
+const contactSection = document.getElementById("contact");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            scrollIndicator.classList.add("is-hidden");
+        } else {
+            scrollIndicator.classList.remove("is-hidden");
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+observer.observe(contactSection);

@@ -53,7 +53,8 @@ section {
     font-family: "Dosis", sans-serif;
     font-optical-sizing: auto;
     font-weight: 500;
-    font-style: normal;    
+    font-style: normal;
+    text-shadow: 3px 3px 5px #c0c0c0;    
 }
 .heading-medium {
     font-size: 1.3rem;
@@ -68,6 +69,8 @@ section {
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
+    font-size: 2rem;
+    text-shadow: none;
 }
 
 
@@ -178,6 +181,49 @@ h2,h3,h4{
 body.loaded .header {
   opacity: 1;
   visibility: visible;
+}
+
+
+/* scroll-indicator
+----------------------------------------------- */
+.scroll-indicator {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 100;
+}
+
+.scroll-arrow {
+    font-size: 22px;
+    color: #999;
+    animation: scroll-down 1.8s ease-in-out infinite;
+}
+
+.scroll-text {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #999;
+    writing-mode: vertical-rl;
+}
+
+@keyframes scroll-down {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+/* Contactに到達したら非表示 */
+.scroll-indicator.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
 
 
@@ -309,7 +355,7 @@ body.loaded .header {
     width: 50px;
     height: 50px;
     text-align: center;
-    border: 1px solid #666666;
+    border: 1px solid #999999;
     background-color: #fff;
     display: flex;
     flex-direction: column;
@@ -322,7 +368,7 @@ body.loaded .header {
 
 .hamburger span {
     display: block;
-    background: #666666;
+    background: #999999;
     width: 100%;
     height: 3px;
     transition: 1s;
@@ -388,10 +434,9 @@ body.loaded .header {
     background-size: cover;
     background-repeat: no-repeat;
     background-position: left top;
-    padding-top: 50px;
 }
 h1{
-    padding-top: 400px;
+    padding-top: 370px;
     padding-left: 50px;
     font-size: 30px;
     font-family: "Dosis", sans-serif;
@@ -533,7 +578,9 @@ h1{
 #works h2{
     color: rgb(229 151 151);
 }
-
+.works-area{
+    padding-top: 10px;
+}
 .works-card{
     background-color:rgba(255, 255, 255, 0.7);
     width: 70%;
@@ -607,7 +654,7 @@ footer{
 /* aouto2
 ------------------------------------------------ */
 .about h3{
-    color: rgb(151 215 174);
+    color: rgb(62, 221, 120);
     font-size: 1.1em;
 }
 .small{
@@ -618,7 +665,7 @@ footer{
     font-weight: normal;
     margin-top: 10px;
     font-size: 13px;
-    color: rgb(151 215 174);
+    color: rgb(62, 221, 120);
 }
 .about2-img,
 .about3-img{
@@ -682,7 +729,7 @@ footer{
 
 
 
-/* パソコン表示
+/* デスクトップ版
 ------------------------------------------------ */
 @media screen and (min-width: 768px) {
 
@@ -735,23 +782,22 @@ footer{
 }
 
 /* hero */
-main{
-    padding-top: 50px;
-}
+
 .hero{
     height: 800px;
     background-image: url(../images/hero.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center top;
+    padding-top: 50px;
 }
 h1{
     padding-top: 400px;
     padding-left: 50px;
-    font-size: 40px;
+    font-size: 30px;
     font-family: "Dosis", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 300;
+    font-weight: 400;
     font-style: normal;
 }
 .color-h {
