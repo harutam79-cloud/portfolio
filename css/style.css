@@ -14,7 +14,7 @@
 }
 img {
     vertical-align: bottom;
-    width: 100%;
+    max-width: 100%;
 }
 html {
   scroll-snap-type: y proximity;
@@ -436,7 +436,7 @@ body.loaded .header {
     background-position: left top;
 }
 h1{
-    padding-top: 370px;
+    padding-top: 400px;
     padding-left: 50px;
     font-size: 30px;
     font-family: "Dosis", sans-serif;
