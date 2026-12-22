@@ -14,7 +14,7 @@
 }
 img {
     vertical-align: bottom;
-    max-width: 100%;
+    width: 100%;
 }
 html {
   scroll-snap-type: y proximity;
@@ -703,6 +703,10 @@ footer{
     max-width: 80%;
     border-radius: 10px;
 }
+.works-detail .banner-min {
+    width: 300px;
+    border-radius: 0;
+}
 .works-detail .works_category{
     font-size: 12px;
 }
@@ -735,7 +739,6 @@ footer{
 .works-info p{
     margin-bottom: 1.5em;
 }
-
 
 
 /* デスクトップ版
